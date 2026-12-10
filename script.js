@@ -4,7 +4,7 @@
 ================================= */
 
 // Paste your own Cesium ion token between the quotes.
-Cesium.Ion.defaultAccessToken = "PASTE_YOUR_CESIUM_TOKEN_HERE";
+Cesium.Ion.defaultAccessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub25jZSI6IlV4QzYtdHgxaGF0bEFtQjYiLCJqdGkiOiI3MjVkMTc0Yy05Njg3LTQwMWEtYjNiMi00N2E3MWFhOTFmMzciLCJpZCI6NTY2MTIwLCJzdWIiOiJkdWNrX2ZpdmVtIiwiaXNzIjoiaHR0cHM6Ly9hcGkuY2VzaXVtLmNvbSIsImF1ZCI6IlByb2plY3QgRnV0dXJlIEdsb2JlIiwiaWF0IjoxNzk2ODk3NTMxfQ.Z9gSkYgGA_ywW7g1YTvSoKllM3KTS8nSvJhcDndquCI";
 
 const viewer = new Cesium.Viewer("cesiumContainer", {
   terrain: Cesium.Terrain.fromWorldTerrain(),

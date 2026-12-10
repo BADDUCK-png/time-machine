@@ -1,1 +1,113 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>TIME MACHINE | Explore the Earth</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- CesiumJS library -->
+  <script src="https://cesium.com/downloads/cesiumjs/releases/1.147/Build/Cesium/Cesium.js"></script>
+  <link
+    href="https://cesium.com/downloads/cesiumjs/releases/1.147/Build/Cesium/Widgets/widgets.css"
+    rel="stylesheet"
+  >
+
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="app">
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-icon">◉</span>
+        <span>TIME MACHINE</span>
+      </div>
+
+      <div class="topbar-label">
+        EARTH THROUGH TIME
+      </div>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">PAST · PRESENT · FUTURE</p>
+      <h1>Explore the <span>unknown.</span></h1>
+      <p class="subtitle">
+        Travel through time and discover how our planet
+        changes across generations.
+      </p>
+    </section>
+
+    <section class="globe-section">
+      <div id="cesiumContainer"></div>
+
+      <div class="globe-label">
+        <span class="live-dot"></span>
+        <span>INTERACTIVE 3D EARTH</span>
+      </div>
+    </section>
+
+    <section class="timeline-panel">
+
+      <div class="year-heading">
+        <div>
+          <p class="eyebrow">SELECTED YEAR</p>
+          <h2 id="yearDisplay">2026</h2>
+        </div>
+
+        <div class="era-label" id="eraLabel">
+          PRESENT DAY
+        </div>
+      </div>
+
+      <input
+        type="range"
+        id="yearSlider"
+        min="1900"
+        max="2100"
+        value="2026"
+        step="1"
+      >
+
+      <div class="timeline-labels">
+        <span>1900</span>
+        <span>1950</span>
+        <span>2000</span>
+        <span>2050</span>
+        <span>2100</span>
+      </div>
+
+      <div class="timeline-buttons">
+        <button id="backButton">− 10 YEARS</button>
+        <button id="playButton">▶ PLAY</button>
+        <button id="forwardButton">+ 10 YEARS</button>
+      </div>
+
+    </section>
+
+    <section class="information-panel">
+      <p class="eyebrow">YOUR JOURNEY</p>
+      <h2 id="infoTitle">The world today</h2>
+      <p id="infoDescription">
+        Explore Earth as it is today. Select another year
+        to travel through time.
+      </p>
+
+      <p class="disclaimer" id="disclaimer">
+        Present-day mode. Historical and future descriptions
+        are illustrative, not live satellite records.
+      </p>
+    </section>
+
+    <footer>
+      <p>TIME MACHINE © 2026</p>
+      <p>THE FUTURE IS A POSSIBILITY, NOT A CERTAINTY.</p>
+    </footer>
+
+  </main>
+</body>
+</html>
